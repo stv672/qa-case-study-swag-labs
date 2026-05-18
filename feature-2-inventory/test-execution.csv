@@ -1,0 +1,22 @@
+﻿Test ID,AC,Title,Priority,Precondition,Steps,Expected Result,Actual Result,Evidence,Status,Defects Link
+TC_006,AC 1,Positive Path - Catalog Display,High,User is logged in with standard_user and redirected to https://www.saucedemo.com/inventory.html,"1. Observe the product listing page.
+2. Count the total number of visible products.
+3. Verify components of any single product item.","The system displays exactly 6 products, each clearly containing an image, title, description, and price tag.","The system displays exactly 6 products, each clearly containing an image, title, description, and price tag.",Feature%202%20Inventory/image%205.png,Pass,N/A
+TC_007,AC 2,Positive Path - Sorting Logic,Medium,User is on the inventory page https://www.saucedemo.com/inventory.html,"1. Click on the sort dropdown menu at the top right.
+2. Select the option ""Price (low to high - high to low)"" and “Name (”A to Z - Z to A)
+3. Verify the alphabet and numerical order of the product prices.","The product list instantly rearranges to match the selected criteria: Name (A to Z), Name (Z to A), Price (low to high), or Price (high to low).","The product list instantly rearranges to match the selected criteria: Name (A to Z), Name (Z to A), Price (low to high), or Price (high to low).","Feature%202%20Inventory/image_(1).png, Feature%202%20Inventory/Screenshot_2026-05-17_00.51.02.png, Feature%202%20Inventory/Screenshot_2026-05-17_00.51.37.png, Feature%202%20Inventory/Screenshot_2026-05-17_00.52.01.png",Pass,N/A
+TC_008,AC 3,Positive Path - Cart State Transition,High,User is on the catalog page and the shopping cart is currently empty.,"1. Click the ""Add to cart"" button on any product (e.g., Sauce Labs Backpack).
+2. Observe the button state and the shopping cart icon at the top right.","The button text instantly changes to ""Remove"", and the shopping cart badge increments by +1. (Clicking ""Remove"" reverses this entire behavior).","The button text instantly changes to ""Remove"", and the shopping cart badge increments by +1. (Clicking ""Remove"" reverses this entire behavior).","Feature%202%20Inventory/Screenshot_2026-05-17_14.49.43.png, Feature%202%20Inventory/Screenshot_2026-05-17_14.50.35.png",Pass,N/A
+TC_009,AC 3 - AC 4,Positive - Remove Item from Cart Page & State Synchronization,High,User has added 1 item to the cart and is on the Cart page https://www.saucedemo.com/cart.html,"1. Click the ""Remove"" button next to the product item.
+2. Observe the product item row and the shopping cart badge at the top right.","- The product is immediately removed from the cart list.
+- The shopping cart badge disappears completely.","- The product is immediately removed from the cart list.
+- The shopping cart badge disappears completely.","Feature%202%20Inventory/Screenshot_2026-05-17_15.00.19.png, Feature%202%20Inventory/Screenshot_2026-05-17_15.00.42.png, Feature%202%20Inventory/Screenshot_2026-05-17_15.01.15.png",Pass,N/A
+TC_010,AC 4,Integration Path - Cart Persistence,High,"User has added item to the cart and is on the Cart page https://www.saucedemo.com/cart.html
+
+","1. Add 2 items to the cart from the inventory page.
+2. Navigate to the Cart page (cart.html).
+3. Click ""Remove"" on only one product item.
+4. Click the ""Continue Shopping"" button.
+5. Verify page redirection and the shopping cart badge count.","- The system redirects the user back to inventory.html.
+- The shopping cart badge remains persistent and still displays the number ""1"".","- The system redirects the user back to inventory.html.
+- The shopping cart badge remains persistent and still displays the number ""1"".","Feature%202%20Inventory/Screenshot_2026-05-17_15.02.01.png, Feature%202%20Inventory/Screenshot_2026-05-17_15.02.34.png",Pass,N/A

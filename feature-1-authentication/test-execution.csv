@@ -1,0 +1,14 @@
+﻿Test ID,AC,Title,Priority,Precondition,Steps,Expected Result,Actual Result,Evidence,Status,Defects Link
+TC_001,AC 1,Positive Path - Standard Login,High,User is on the login page of https://www.saucedemo.com/,"  1. Enter username: standard_user
+  2. Enter password: secret_sauce
+  3. Click “Login” button.",The system successfully logs in and redirects the user to the product catalog page.,The system successfully logs in and redirects the user to the product catalog page.,Feature%201%20Authentication%20&%20Login/image%206.png,Pass,N/A
+TC_002,AC 5,Non-functional - Performance,High,User is on the login page of https://www.saucedemo.com/,"  1. Enter username: performance_glitch_user
+  2. Enter password: secret_sauce
+  3. Click “Login” button.",The system allows successful login and full loading of the product list interface with a response time of no more than 3 seconds.,"When click Login, the system has to run more than 5 seconds to login",Feature%201%20Authentication%20&%20Login/image_(1).png,Fail,https://www.notion.so/Feature-1-Authentication-Login-362645652ed580888184f15fad7373f6?source=copy_link#360645652ed5807591b1f1203c32d578
+TC_003,AC 2,Negative - Account locked,High,User is on the login page of https://www.saucedemo.com/,"  1. Enter username: locked_out_user
+  2. Enter password: secret_sauce
+  3. Click “Login” button.",The system should NOT allow login and should display a clear error message indicating that the account has been locked.,The system should NOT allow login and should display a clear error message indicating that the account has been locked.,Feature%201%20Authentication%20&%20Login/image_(2).png,Pass,N/A
+TC_004,AC 3,Negative - Incorrect information,High,User is on the login page of https://www.saucedemo.com/,"  1. Enter an invalid username (e.g., wrong_user) and a valid password (secret_sauce).
+  2. Click “Login” button.","The system will not allow login and will display the error message ""Username and password do not match"".","The system will not allow login and will display the error message ""Username and password do not match"".",Feature%201%20Authentication%20&%20Login/image_(3).png,Pass,N/A
+TC_005,AC 4,Negative - Leave the data field blank,High,User is on the login page of https://www.saucedemo.com/,"  1. Leave both Username and Password fields completely blank.
+  2. Click “Login” button.",The system prompts for information input and displays a corresponding error message for the blank field.,The system prompts for information input and displays a corresponding error message for the blank field.,Feature%201%20Authentication%20&%20Login/image_(4).png,Pass,N/A

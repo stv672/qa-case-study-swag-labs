@@ -1,0 +1,17 @@
+﻿Test ID,AC,Test Purpose,Test Technique,Title,Priority,Precondition,Steps,Expected Result,Actual Result,Status
+TC_006,AC 1,"Verify the default visual hierarchy and structural integrity of the product catalog layout, ensuring all core UI components are displayed.",Equivalence Partitioning - Valid UI State,Positive Path - Catalog Display,High,User is logged in with standard_user and redirected to https://www.saucedemo.com/inventory.html,"1. Observe the product listing page.
+2. Count the total number of visible products.
+3. Verify components of any single product item.","The system displays exactly 6 products, each clearly containing an image, title, description, and price tag.",N/A,Not started
+TC_007,AC 2,To validate the functional accuracy of the alphabetical and numerical data sorting filters across multiple conditions.,Logic Testing - Dropdown Filter Matrix,Positive Path - Sorting Logic,Medium,User is on the inventory page https://www.saucedemo.com/inventory.html,"1. Click on the sort dropdown menu at the top right.
+2. Select the option ""Price (low to high - high to low)"" and “Name (”A to Z - Z to A)
+3. Verify the alphabet and numerical order of the product prices.","The product list instantly rearranges to match the selected criteria: Name (A to Z), Name (Z to A), Price (low to high), or Price (high to low).",N/A,Not started
+TC_008,AC 3,To evaluate the real-time interaction and two-way state synchronization between product action buttons and global header badge counters.,State Transition Testing - Active ←→ Inactive States,Positive Path - Cart State Transition,High,User is on the catalog page and the shopping cart is currently empty.,"1. Click the ""Add to cart"" button on any product (e.g., Sauce Labs Backpack).
+2. Observe the button state and the shopping cart icon at the top right.","The button text instantly changes to ""Remove"", and the shopping cart badge increments by +1. (Clicking ""Remove"" reverses this entire behavior).",N/A,Not started
+TC_009,AC 3 - AC 4,"To ensure cross-page synchronization, verifying that item removals from the checkout page correctly flush out global application states.",Integration Testing - Data State Synchronization,Positive - Remove Item from Cart Page & State Synchronization,High,User has added 1 item to the cart and is on the Cart page https://www.saucedemo.com/cart.html,"1. Click the ""Remove"" button next to the product item.
+2. Observe the product item row and the shopping cart badge at the top right.","- The product is immediately removed from the cart list.
+- The shopping cart badge disappears completely.",N/A,Not started
+TC_005,AC 4,"To validate session data persistence, ensuring selected user items are completely preserved during backward and forward page navigation.",Use Case Testing - Data Persistence Verification,Integration Path - Cart Persistence,High,"User has added item to the cart and is on the Cart page https://www.saucedemo.com/cart.html
+
+","1. Click the ""Continue Shopping"" button.
+2. Verify the page redirection and the shopping cart badge count.","- The system redirects the user back to inventory.html.
+- The shopping cart badge remains persistent and still displays the number ""1"".",N/A,Not started

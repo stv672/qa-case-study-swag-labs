@@ -1,0 +1,12 @@
+﻿Test ID,AC,Test Purpose,Test Technique,Title,Priority,Precondition,Steps to Reproduce,Expected Result,Actual Result,Status
+TC_011,AC 1,To verify that the checkout form validation successfully intercepts empty submissions and alerts the user with proper error messaging.,Boundary Value Analysis - Blank Field Checking,Negative Path - Empty Checkout Form Submission,High," Checkout Form SubmissionUser has items in the cart and is on the first checkout step (checkout-step-one.html).","1. Leave First Name, Last Name, and Postal Code completely blank.
+2. Click the ""Continue"" button.","- The system blocks navigation.
+- A clear error message is displayed: Error: First Name is required.",N/A,Not started
+TC_012,AC 1,To confirm that partial form inputs are properly blocked and that specific field validation strings trigger dynamically based on missing data.,Equivalence Partitioning - Invalid Input Combinations,Negative Path - Missing Postal Code Validation,High,User is on checkout-step-one.html.,"1. Enter valid data into First Name and Last Name.
+2. Leave Zip/Postal Code blank.
+3. Click the ""Continue"" button.","- The system blocks navigation.
+- A clear error message is displayed: Error: Postal Code is required.",N/A,Not started
+TC_013,AC 2,"To validate the arithmetic correctness of the checkout engine, ensuring subtotal summation, tax percentages, and final totals match exact business rules.",Logic Testing - Calculation Matrix,Positive Path - Order Overview Financial Calculation,High,"Overview Financial Calculation User has multiple items in the cart (e.g., $29.99 and $9.99), fills out the info form correctly, and clicks ""Continue"".","1. Navigate to /checkout-step-two.html.
+2. Verify the Item total.
+3. Verify that Tax equals ~8% of the Item total.
+4. Verify that Total matches the sum of Item total + Tax.","The button text instantly changes to ""Remove"", and the shopping cart badge increments by +1. (Clicking ""Remove"" reverses this entire behavior).",N/A,Not started

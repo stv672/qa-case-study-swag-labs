@@ -1,0 +1,18 @@
+﻿Test ID,AC,Title,Priority,Precondition,Steps to Reproduce,Expected Result,Actual Result,Evidence,Status,Defects Link
+TC_011,AC 1,Negative Path - Empty Checkout Form Submission,High," Checkout Form SubmissionUser has items in the cart and is on the first checkout step (checkout-step-one.html).","1. Leave First Name, Last Name, and Postal Code completely blank.
+2. Click the ""Continue"" button.","- The system blocks navigation.
+- A clear error message is displayed: Error: First Name is required.","- The system blocks navigation.
+- A clear error message is displayed: Error: First Name is required.",Feature%203%20Checkout%20Flow/Screenshot_2026-05-17_16.43.28.png,Pass,N/A
+TC_012,AC 1,Negative Path - Missing Postal Code Validation,High,User is on checkout-step-one.html.,"1. Enter valid data into First Name and Last Name.
+2. Leave Zip/Postal Code blank.
+3. Click the ""Continue"" button.","- The system blocks navigation.
+- A clear error message is displayed: Error: Postal Code is required.","- The system blocks navigation.
+- A clear error message is displayed: Error: Postal Code is required.",Feature%203%20Checkout%20Flow/Screenshot_2026-05-17_16.44.14.png,Pass,N/A
+TC_013,AC 2,Positive Path - Order Overview Financial Calculation,High,"Overview Financial Calculation User has multiple items in the cart (e.g., $29.99 and $9.99), fills out the info form correctly, and clicks ""Continue"".","1. Navigate to /checkout-step-two.html.
+2. Verify the Item total.
+3. Verify that Tax equals ~8% of the Item total.
+4. Verify that Total matches the sum of Item total + Tax.","- Item total displays exactly $39.98 .
+-  Taxdisplays exactly$3.20.
+- Total displays exactly $43.18 .","- Item total displays exactly $39.98 .
+-  Taxdisplays exactly$3.20.
+- Total displays exactly $43.18 .",Feature%203%20Checkout%20Flow/Screenshot_2026-05-17_16.45.19.png,Pass,N/A

@@ -1,0 +1,14 @@
+﻿Test ID,AC,Test Purpose,Test Technique,Title,Priority,Precondition,Steps,Expected Result,Actual Result,Status
+TC_001,AC 1,To verify valid standard user can successfully access the system and land on the core product page without any system blockages.,"Equivalence Partitioning - Valid Input Class ",Positive Path - Standard Login,High,User is on the login page of https://www.saucedemo.com/,"  1. Enter username: standard_user
+  2. Enter password: secret_sauce
+  3. Click “Login” button.",The system successfully logs in and redirects the user to the product catalog page.,N/A,Not started
+TC_002,AC 5,To ensure the system's performance meets the acceptable non-functional SLA threshold (loading completely within 3 seconds) under standard conditions.,Performance Efficiency Testing - Non Functional Verification,Non-functional - Performance,High,User is on the login page of https://www.saucedemo.com/,"  1. Enter username: performance_glitch_user
+  2. Enter password: secret_sauce
+  3. Click “Login” button.",The system allows successful login and full loading of the product list interface with a response time of no more than 3 seconds.,N/A,Not started
+TC_003,AC 2,To evaluate the system’s security and error handling mechanisms when a restricted/locked account attempts to bypass authentication.,Equivalence Partitioning - Invalid Input Class,Negative - Account locked,High,User is on the login page of https://www.saucedemo.com/,"  1. Enter username: locked_out_user
+  2. Enter password: secret_sauce
+  3. Click “Login” button.",The system should NOT allow login and should display a clear error message indicating that the account has been locked.,N/A,Not started
+TC_004,AC 3,To confirm the authentication subsystem correctly rejects unmatching credentials and displays an informative security error message.,Equivalence Partitioning - Invalid Combination,Negative - Incorrect information,High,User is on the login page of https://www.saucedemo.com/,"  1. Enter an invalid username (e.g., wrong_user) and a valid password (secret_sauce).
+  2. Click “Login” button.","The system will not allow login and will display the error message ""Username and password do not match"".",N/A,Not started
+TC_005,AC 4,To validate that input validation controls prevent form submission when mandatory entry fields are left completely empty.,Boundary Value Analysis - Null/ Empty States,Negative - Leave the data field blank,High,User is on the login page of https://www.saucedemo.com/,"  1. Leave both Username and Password fields completely blank.
+  2. Click “Login” button.",The system prompts for information input and displays a corresponding error message for the blank field.,N/A,Not started
